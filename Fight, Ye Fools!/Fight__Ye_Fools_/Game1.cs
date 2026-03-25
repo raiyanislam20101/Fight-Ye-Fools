@@ -1,3 +1,4 @@
+
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Content;
@@ -23,6 +24,7 @@ namespace Fight__Ye_Fools_
         {
             graphics = new GraphicsDeviceManager(this);
             Content.RootDirectory = "Content";
+            ////
         }
 
         /// <summary>
