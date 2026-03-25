@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35130.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fight__Ye_Fools_", "Fight, Ye Fools!\Fight__Ye_Fools_\Fight__Ye_Fools_.csproj", "{28177A9B-AAEA-4536-8255-C3BC819491FA}"
+EndProject
+Project("{96E2B04D-8817-42C6-938A-82C39BA4D311}") = "Fight__Ye_Fools_Content", "Fight, Ye Fools!\Fight__Ye_Fools_Content\Fight__Ye_Fools_Content.contentproj", "{A96E7206-75BC-4634-B80C-661DED2E962C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28177A9B-AAEA-4536-8255-C3BC819491FA}.Debug|x86.ActiveCfg = Debug|x86
+		{28177A9B-AAEA-4536-8255-C3BC819491FA}.Debug|x86.Build.0 = Debug|x86
+		{28177A9B-AAEA-4536-8255-C3BC819491FA}.Release|x86.ActiveCfg = Release|x86
+		{28177A9B-AAEA-4536-8255-C3BC819491FA}.Release|x86.Build.0 = Release|x86
+		{A96E7206-75BC-4634-B80C-661DED2E962C}.Debug|x86.ActiveCfg = Debug|x86
+		{A96E7206-75BC-4634-B80C-661DED2E962C}.Release|x86.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FEFAF6D-E1ED-4651-879F-1FCA06D06B75}
+	EndGlobalSection
+EndGlobal
